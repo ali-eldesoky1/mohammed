@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حكايتنا | الصفحة الرئيسية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dark.css" />
+</head>
+
+<body class="site-page">
+    <div class="petals petals-soft" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="brand" href="home.html">محمد <i>♥</i> بسمله</a>
+        <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+        <nav class="nav-links">
+            <a class="active" href="home.html">الرئيسية</a>
+            <a href="memories.html">ذكرياتنا</a>
+            <a href="letter.html">رسالة ليكي</a>
+        </nav>
+        <button class="theme-toggle" aria-label="تفعيل الوضع الغامق" title="الوضع الغامق"><span>☾</span></button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">إلى أجمل صدفة في حياتي</p>
+                <h1>كل يوم معاكي<br>هو <em>حكاية</em> جديدة.</h1>
+                <p>عملت المكان ده علشان كل مرة تدخليه تفتكري قد إيه وجودك ملوّن أيامي، وقد إيه أنا محظوظ بيكي.</p>
+                <div class="hero-actions">
+                    <a class="button" href="memories.html">شوّفي ذكرياتنا <span>←</span></a>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <!-- استبدل الرابط بصورة حقيقية ليكم -->
+                <img src="lo.jpg" alt="لحظة رومانسية" />
+                <div class="photo-note">أحلى يوم كان يوم ما قابلتك <span>♥</span></div>
+            </div>
+        </section>
+
+        <section class="counter-section">
+            <p>من أول يوم قابلتك فيه وإحنا بنكتب حكايتنا</p>
+            <div class="counter-grid" data-start-date="2024-02-14">
+                <div><strong id="daysCount">0</strong><span>يوم حب</span></div>
+                <div><strong id="hoursCount">0</strong><span>ساعة فرح</span></div>
+                <div><strong>∞</strong><span>سبب إني أحبك</span></div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <span>“</span>
+            <blockquote>لو كان للحب عنوان، فأكيد هيكون اسمك.</blockquote>
+            <p>— من قلبي ليكي</p>
+        </section>
+
+        <section class="little-things">
+            <div class="section-heading">
+                <p class="eyebrow">تفاصيل بحبها فيكي</p>
+                <h2>حاجات صغيرة… بس بتفرق معايا أوي</h2>
+            </div>
+            <div class="things-grid">
+                <article><b>01</b><span class="thing-icon">☀</span>
+                    <h3>ضحكتك</h3>
+                    <p>بتصلّح أي يوم حتى لو كان صعب.</p>
+                </article>
+                <article><b>02</b><span class="thing-icon">✿</span>
+                    <h3>اهتمامك</h3>
+                    <p>بتخليني دايمًا أحس إني في أمان.</p>
+                </article>
+                <article><b>03</b><span class="thing-icon">✦</span>
+                    <h3>وجودك</h3>
+                    <p>أبسط حاجة، وأجمل حاجة في حياتي.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <div class="page-navigation">
+        <span></span>
+        <a class="next-page" href="memories.html">التالي ←</a>
+    </div>
+    <footer>اتعمل بكل الحب علشان ليلى <span>♥</span></footer>
+    <audio id="loveSong" loop preload="auto">
+        <source src="assets/our-song.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+
+</html>

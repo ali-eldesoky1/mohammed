@@ -1,0 +1,134 @@
+/* زر الوضع الغامق والثيم الرومانسي الداكن */
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d9b5c0;
+    border-radius: 50%;
+    background: transparent;
+    color: #6e2946;
+    cursor: pointer;
+    font-size: 22px;
+    transition: .3s;
+}
+
+.theme-toggle:hover {
+    transform: rotate(-18deg);
+    background: #f5e2e6;
+}
+
+.welcome-theme-toggle {
+    position: fixed;
+    top: 22px;
+    left: 22px;
+    z-index: 3;
+}
+
+body.dark-mode {
+    --wine: #f2b5c9;
+    --rose: #ff8daf;
+    --paper: #170e1a;
+    --ink: #f8e9ed;
+    --gold: #e8bf82;
+    background: #170e1a;
+    color: #f8e9ed;
+}
+
+.dark-mode .site-header,
+.dark-mode footer {
+    border-color: #4a293b;
+}
+
+.dark-mode.welcome-page {
+    background: radial-gradient(circle at 20% 15%, #352032 0 5%, transparent 35%), linear-gradient(140deg, #170e1a, #2b1725 55%, #3b1e31);
+}
+
+.dark-mode .welcome-card {
+    background: rgba(38, 20, 33, .88);
+    border-color: #70425a;
+    box-shadow: 0 26px 70px #0008;
+}
+
+.dark-mode .welcome-copy,
+.dark-mode .password-form label {
+    color: #f4dce4;
+}
+
+.dark-mode .password-form input {
+    background: #1d101a;
+    border-color: #70425a;
+    color: #fff;
+}
+
+.dark-mode .hint,
+.dark-mode .date {
+    color: #d6b6c1;
+}
+
+.dark-mode .nav-links a {
+    color: #d6b7c1;
+}
+
+.dark-mode .nav-links a.active,
+.dark-mode .nav-links a:hover {
+    color: #ff9abb;
+}
+
+.dark-mode .theme-toggle {
+    color: #ffe4eb;
+    border-color: #865269;
+    background: #2d1727;
+}
+
+.dark-mode .theme-toggle:hover {
+    background: #472237;
+}
+
+.dark-mode .hero-text>p:not(.eyebrow),
+.dark-mode .page-intro>p:last-child,
+.dark-mode .things-grid p,
+.dark-mode .video-section p {
+    color: #d8bac4;
+}
+
+.dark-mode .photo-note,
+.dark-mode .things-grid article,
+.dark-mode .letter-card {
+    background: #291725;
+    color: #f8e9ed;
+    border-color: #543146;
+    box-shadow: 0 15px 48px #0006;
+}
+
+.dark-mode .quote-section {
+    background: #25131f;
+}
+
+.dark-mode .quote-section blockquote {
+    color: #ffd2df;
+}
+
+.dark-mode .video-section {
+    background: #321b2b;
+}
+
+.dark-mode .letter-content {
+    color: #f6dae2;
+}
+
+.dark-mode .letter-date {
+    color: #d7aebb;
+}
+
+.dark-mode .envelope-heart {
+    background: #4a2238;
+}
+
+.dark-mode .hero-photo img {
+    box-shadow: 17px 17px 0 #54283f;
+}
+
+@media (max-width: 700px) {
+    .dark-mode .nav-links {
+        background: #291725;
+    }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حكايتنا | محمد و بسمله</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dark.css" />
+</head>
+
+<body class="welcome-page">
+    <button class="theme-toggle welcome-theme-toggle" aria-label="تفعيل الوضع الغامق"
+        title="الوضع الغامق"><span>☾</span></button>
+    <div class="petals" aria-hidden="true"></div>
+    <main class="welcome-card">
+        <div class="mini-heart">♥</div>
+        <p class="eyebrow">حكاية بدأت في</p>
+        <h1>محمد <span>و</span> بسمله</h1>
+        <p class="date">14 فبراير 2024</p>
+        <div class="divider"><span>✦</span></div>
+        <p class="welcome-copy">هذا المكان الصغير محفوظ لأجمل تفاصيلنا.</p>
+        <form id="loginForm" class="password-form">
+            <label for="password">اكتبي تاريخ ميلادي علشان تفتحي قلب الحكاية</label>
+            <input id="password" type="password" inputmode="numeric" placeholder="2/5/2010" autocomplete="off"
+                required />
+            <button type="submit">افتحي الرسالة <span>←</span></button>
+            <small id="errorMessage" class="error-message" aria-live="polite"></small>
+        </form>
+        <p class="hint">مفتاحنا السري: تاريخ ميلاده بدون فواصل</p>
+    </main>
+    <audio id="loveSong" loop preload="auto">
+        <source src="assets/our-song.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
